@@ -9,9 +9,10 @@
       <sparkle:version>168</sparkle:version>
       <sparkle:shortVersionString>1.50.24 (168)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.24</h2><p>Build 168</p><ul><li>Bug fixes and improvements</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.24</h2><p>Build 168</p><ul><li>Brush size ring on hover and stroke (cursor hides in paint mode), Paint/Erase explicit mode switch replacing the toggle chip, freeform shape resize with 8 visible handles, and live drafts that skip fixed-kernel spatial ops so color drags preview cleanly (kept while a Texture/Clarity/Sharpness/NR slider moves)</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+
 ]]></description>
-      <pubDate>Mon, 30 Nov 2026 14:39:15 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 14:43:30 +0000</pubDate>
       <enclosure
         url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.24-b168/trails-rg-studio-1.50.24-macos.zip"
         sparkle:edSignature="CvKOrCcxk3+u5RzUxejONqDOtqD094BhbBCz5zvhPtOcnrwmedlDlI5x21oOpg2IVbg2PmvHfDscK8lSmV2uAA=="
