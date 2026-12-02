@@ -5,19 +5,19 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.27 (179)</title>
-      <sparkle:version>179</sparkle:version>
-      <sparkle:shortVersionString>1.50.27 (179)</sparkle:shortVersionString>
+      <title>Version 1.50.28 (180)</title>
+      <sparkle:version>180</sparkle:version>
+      <sparkle:shortVersionString>1.50.28 (180)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.27</h2><p>Build 179</p><ul><li>Bug fixes and improvements</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.28</h2><p>Build 180</p><ul><li>Bug fixes and improvements</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Wed, 02 Dec 2026 05:58:53 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 06:40:08 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.27-b179/trails-rg-studio-1.50.27-macos.zip"
-        sparkle:edSignature="FCT5vmS0kL2gFgJrVjJYwAIPwLVMHrLN3ufmf/ygd5U7sZRW5JnxBTsMAPNsUhfv6wR7JGM90wB7poTMO2WlAQ=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.28-b180/trails-rg-studio-1.50.28-macos.zip"
+        sparkle:edSignature="kCW7m+cKGBp8vCeG615r4TnVtKCPnqJeF8S5yRfRaHQzQP2JBSdlIxQjsdFM6O2PqrE7S1kqKkNaatYF8molCA=="
         sparkle:os="macos"
-        length="97388113"
+        length="97392112"
         type="application/octet-stream" />
     </item>
   </channel>
