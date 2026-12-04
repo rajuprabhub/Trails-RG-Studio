@@ -5,19 +5,19 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.30 (192)</title>
-      <sparkle:version>192</sparkle:version>
-      <sparkle:shortVersionString>1.50.30 (192)</sparkle:shortVersionString>
+      <title>Version 1.50.30 (195)</title>
+      <sparkle:version>195</sparkle:version>
+      <sparkle:shortVersionString>1.50.30 (195)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.30</h2><p>Build 192</p><ul><li>Production rollout of 191 (Play version-code bump only, no app changes)</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.30</h2><p>Build 195</p><ul><li>Central resource management phase 1: StudioResourceManager budgets/pressure/admission, P0–P5 scheduler with prefetch migration (latest viewport wins), Eco/Balanced/Performance/Custom profiles, staged purge with status dashboard, OS memory-pressure hook. Library sort/filter/search line scrolls below 800dp instead of overflowing</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Thu, 03 Dec 2026 17:09:40 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 02:29:57 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b192/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="oynQsIZYAqcxMv5bHMTp7pjQEXxe3f9TU0UbUPf/RTFBl3fNk+gFiU1QB9v5wMGGHsipIUlyFXRdSiUf4pFhAQ=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b195/trails-rg-studio-1.50.30-macos.zip"
+        sparkle:edSignature="dsi7rYeuePQd3Pd6HCoJiZHQmvjNRp7OUnq6xwDhi9suRMGvQGkWyTSUDoWZubGnaQ7+yTCAz/uqKDxWqPLnCQ=="
         sparkle:os="macos"
-        length="97455107"
+        length="97522541"
         type="application/octet-stream" />
     </item>
   </channel>
