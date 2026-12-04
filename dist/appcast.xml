@@ -5,19 +5,19 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.30 (198)</title>
-      <sparkle:version>198</sparkle:version>
-      <sparkle:shortVersionString>1.50.30 (198)</sparkle:shortVersionString>
+      <title>Version 1.50.30 (199)</title>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>1.50.30 (199)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.30</h2><p>Build 198</p><ul><li>Mac cull workspace shell (desktop-only, phone untouched): top tabs, Grid/Loupe/Compare/Survey/Burst mode bar, collection sidebar, side-by-side compare center, inspector with stars/assessment/metadata, filmstrip, action bar, status counts. Grid mode reuses the pre-workspace pane verbatim (grid/detail/list, key chords, range select)</li><li>lands on Grid to keep the desktop contract</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.30</h2><p>Build 199</p><ul><li>Cull workspace delivery — mode bar follows visible state (Gallery grids, Cull remembers decision modes, Edit forwards), filmstrip hidden in Grid/Survey, zoom controls only in Loupe/Compare, Survey shows selected eligible stills, Loupe filename+position with rapid prev/next, Compare filenames+swap+single-frame guidance, Burst position headers, auto metadata enrich on workspace mount, presentation prefs with reset, adaptive medium/phone layouts with labeled screenshot matrix</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Fri, 04 Dec 2026 15:01:06 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 16:53:22 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b198/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="uk1hIljaHWI0q3TX7Jhl6ftJ4/v1LfkZJexhy3+vJbiFI1EoadcBpgfsAkox/h+NNLZf3RGU31Yo/wB0CaFuAg=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b199/trails-rg-studio-1.50.30-macos.zip"
+        sparkle:edSignature="F9/cFBlL0B5kuDFJeU2af2uWcVM8X6CWlXHdN4zjHzvdLuTnbx9F4uflgIhTd3X0rSDWkVhTdsg4FJ7A31R+Bg=="
         sparkle:os="macos"
-        length="97573557"
+        length="97637332"
         type="application/octet-stream" />
     </item>
   </channel>
