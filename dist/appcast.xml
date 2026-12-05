@@ -5,19 +5,18 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.30 (203)</title>
-      <sparkle:version>203</sparkle:version>
-      <sparkle:shortVersionString>1.50.30 (203)</sparkle:shortVersionString>
+      <title>Version 1.50.30 (204)</title>
+      <sparkle:version>204</sparkle:version>
+      <sparkle:shortVersionString>1.50.30 (204)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.30</h2><p>Build 203</p><ul><li>Settings redesign — 56px persisted icon rail, closed-by-default sidebar/inspector, single action row with count-once, full compare/gallery panes via owner slots, Back to Library with state restore, collection-title popover with smart groups, filter badge/chips/clear-all, on-demand search, scene headings, Edit photo + Export selection, inspector capture/assessment/file details, 48px touch targets, labeled screenshot matrix</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
-
+<h2>Trails RG Studio 1.50.30 (build 204)</h2><ul><li>Library folder tree restored with visible sidebar toggle and View Options panel</li><li>Focus overlays split by source (camera AF point vs Cull sharpness region), hidden by default with one-tap Hide-all</li><li>Tile controls for filenames, pick/reject, assessment labels, and star ratings; filmstrip toggle</li><li>Settings Display and review section on macOS and Android</li></ul>
 ]]></description>
-      <pubDate>Sat, 05 Dec 2026 08:49:56 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:03:46 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b203/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="JR0sAnfHP5vcwK9Awz2W72u150QZ2nTq0O3dqrnjiqdhKgBxNZu4k92GQX2931gFCzPXcoDXXrlj4MBYED8lAw=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b204/trails-rg-studio-1.50.30-macos.zip"
+        sparkle:edSignature="3doIoq9xe9UeSSc98fJ1k/havC1UEcnmDl87tck6v4wliUHni6umtkqh3e+2QTT7Pkg08leVRy8yvTXgjoZVBg=="
         sparkle:os="macos"
-        length="97794405"
+        length="97944671"
         type="application/octet-stream" />
     </item>
   </channel>
