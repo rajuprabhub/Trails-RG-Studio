@@ -5,19 +5,19 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.30 (214)</title>
-      <sparkle:version>214</sparkle:version>
-      <sparkle:shortVersionString>1.50.30 (214)</sparkle:shortVersionString>
+      <title>Version 1.50.30 (215)</title>
+      <sparkle:version>215</sparkle:version>
+      <sparkle:shortVersionString>1.50.30 (215)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.30</h2><p>Build 214</p><ul><li>Startup and preview-lifecycle corrections: session restore deferred past the first frame, no forced fullscreen Space animation on Mac launch, stuck &quot;Updating preview&quot; lifecycle guard with opt-in stage pixel stats, unlink-confirm keyboard support, and presence-checked settings writes. Full suite: 2,168 passed, 0 failed</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.30</h2><p>Build 215</p><ul><li>Gallery phase 2 (incremental batched discovery with stable keyed tiles, adaptive stat/sidecar windows) and album identity index (measured 1,841 ms to 101 ms on duplicate merges). Full suite: 2,176 passed, 0 failed</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Sun, 06 Dec 2026 13:09:34 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 13:53:16 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b214/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="dgQklsU6A3F158lkFOpqPTauQz51MHno2HVSmuXfKWjZEBatPGfbp3bzy782A7AnATEbESP9Ug5y3o5HpGP+DQ=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b215/trails-rg-studio-1.50.30-macos.zip"
+        sparkle:edSignature="d9cFgjsmjt6jUCBb+GbKyN/B7CAWkmoVe5mGj0R4V37R/hwRuCxeh3KKXxiWdCSd395nc5lcSholqp6jIANKAg=="
         sparkle:os="macos"
-        length="98059537"
+        length="98065755"
         type="application/octet-stream" />
     </item>
   </channel>
