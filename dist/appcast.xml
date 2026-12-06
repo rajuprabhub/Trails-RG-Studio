@@ -5,19 +5,19 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
-      <title>Version 1.50.30 (212)</title>
-      <sparkle:version>212</sparkle:version>
-      <sparkle:shortVersionString>1.50.30 (212)</sparkle:shortVersionString>
+      <title>Version 1.50.30 (213)</title>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>1.50.30 (213)</sparkle:shortVersionString>
       <description><![CDATA[
-<h2>Trails RG Studio 1.50.30</h2><p>Build 212</p><ul><li>Production performance audit fixes: Editor view-decode admission under the shared byte budget (foreground proceeds, always released), “Edit with…” app discovery off the UI thread with progressive dialog, O(1) reservation accounting, disposal-safe resource release for scans that outlive their controller, and fixture allowlists for temp-tree recursion tests. Full suite: 2,160 passed, 0 failed</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+<h2>Trails RG Studio 1.50.30</h2><p>Build 213</p><ul><li>Duplicate linked-storage cleanup: atomic find-or-create link registration keyed by canonical place identity (re-linking the same folder reuses one record), store-level idempotency, duplicate-record migration with metadata preservation, and scan-outcome-aware resync. Full suite: 2,160 passed, 0 failed</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Sun, 06 Dec 2026 12:26:57 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 12:37:36 +0000</pubDate>
       <enclosure
-        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b212/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="YnbGp8IHzsenb+beofp1qTxZe1pgtec2Epu0Xh0fAQ5JXZMJJ6Z3TCJap8uth8I9F9p2VcL6sfkfQQ1bh2I4BQ=="
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b213/trails-rg-studio-1.50.30-macos.zip"
+        sparkle:edSignature="aQElT7dwS4Arhj2DrxjUpnSIqO5K9aJpH+p+LdWJvHGeiGMUFWa1daM7HbA7AlkvZyUpWLx95AdorE9wnO9IBg=="
         sparkle:os="macos"
-        length="98050860"
+        length="98050726"
         type="application/octet-stream" />
     </item>
   </channel>
