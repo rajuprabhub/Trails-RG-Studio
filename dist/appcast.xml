@@ -12,12 +12,12 @@
 <h2>Trails RG Studio 1.50.30</h2><p>Build 212</p><ul><li>Production performance audit fixes: Editor view-decode admission under the shared byte budget (foreground proceeds, always released), “Edit with…” app discovery off the UI thread with progressive dialog, O(1) reservation accounting, disposal-safe resource release for scans that outlive their controller, and fixture allowlists for temp-tree recursion tests. Full suite: 2,160 passed, 0 failed</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
 
 ]]></description>
-      <pubDate>Sun, 06 Dec 2026 12:14:08 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 12:26:57 +0000</pubDate>
       <enclosure
         url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.50.30-b212/trails-rg-studio-1.50.30-macos.zip"
-        sparkle:edSignature="tw3EeqvCgQAMMLYB5KsYnoTMujD499KiXbm1hf1af3Dp7qq3c1Im9aUPBvnoczJxqSh8oEK7fxIxMZ5VzgRHBA=="
+        sparkle:edSignature="YnbGp8IHzsenb+beofp1qTxZe1pgtec2Epu0Xh0fAQ5JXZMJJ6Z3TCJap8uth8I9F9p2VcL6sfkfQQ1bh2I4BQ=="
         sparkle:os="macos"
-        length="98005956"
+        length="98050860"
         type="application/octet-stream" />
     </item>
   </channel>
