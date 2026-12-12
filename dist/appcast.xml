@@ -4,6 +4,21 @@
     <title>Trails RG Studio</title>
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
+<item>
+      <title>Version 1.60.0 (218)</title>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>1.60.0 (218)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.60.0</h2><p>Build 218 — macOS</p><p>This release improves application reliability, native rendering infrastructure and overall editing stability.</p><ul><li>Improved native image-engine integration.</li><li>Improved Metal preview session lifecycle and recovery.</li><li>Better handling of source switching and failed preview initialization.</li><li>Improved memory and resource handling.</li><li>Continued refinement of the editing experience.</li></ul><p>Compatibility: universal macOS application (Apple Silicon and Intel); minimum supported macOS: 14.0. Metal preview remains disabled by default.</p><p>Installation: Trails RG Studio is distributed directly and is not Apple-notarized. On first launch, macOS may require you to right-click the application in Finder, select <b>Open</b>, and confirm the warning. Future in-app updates are verified using the application's Sparkle Ed25519 update signature.</p><p>Known limitations: Metal preview remains opt-in. This is the first macOS Sparkle distribution release; upgrade behavior will be verified following publication.</p>
+]]></description>
+      <pubDate>Sat, 12 Dec 2026 06:25:52 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.60.0-b218/trails-rg-studio-1.60.0-macos.zip"
+        sparkle:edSignature="5YaNWyXJhEyu5CxV4Rgo0yKtfXGkV7XAR+i8NP3QNl+tiAYjCcDxgddhnOJ1q/vVC8/WtOXEEf3zZOreNzlcAg=="
+        sparkle:os="macos"
+        length="98258075"
+        type="application/octet-stream" />
+    </item>
     <item>
       <title>Version 1.50.30 (216)</title>
       <sparkle:version>216</sparkle:version>
