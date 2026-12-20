@@ -5,6 +5,22 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.62.0 (221)</title>
+      <sparkle:version>221</sparkle:version>
+      <sparkle:shortVersionString>1.62.0 (221)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.62.0</h2><p>Build 221</p><ul><li>New look: top module bar and Lightroom-style side panels with a histogram, Lightroom keyboard shortcuts (see above). Masks and brushes stay on the subject through crop, straighten and rotate</li><li>rotate and flip no longer change the original file (older app versions will not see the new rotations). Straighten shows in preview and export</li><li>edit history panels</li><li>typed crop sizes</li><li>sync asks first and can be undone. Exports carry an sRGB profile</li><li>edited 16-bit TIFFs no longer come out black. Duplicate finder compares exact file contents, lets you pick the copy to keep and moves the rest to Trash. Safer archive and cross-drive moves, culls that no longer stall, native crash fixes. Share gallery drops its password and expiry options (they protected nothing)</li><li>the Panorama Flip button is gone (it rewrote the original)</li><li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li></ul>
+
+]]></description>
+      <pubDate>Sun, 20 Dec 2026 04:41:09 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.62.0-b221/trails-rg-studio-1.62.0-macos.zip"
+        sparkle:edSignature="uYqglePA2bncLEkVFUj71OhrRhNdUYd/mdlardA97mlHES7aQc/DTnzVSmwQ1RDnCoP9OZ4AYuzPVcvRaDRKAA=="
+        sparkle:os="macos"
+        length="98076143"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.61.0 (220)</title>
       <sparkle:version>220</sparkle:version>
       <sparkle:shortVersionString>1.61.0 (220)</sparkle:shortVersionString>
