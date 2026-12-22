@@ -5,6 +5,30 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.63.0 (222)</title>
+      <sparkle:version>222</sparkle:version>
+      <sparkle:shortVersionString>1.63.0 (222)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.63.0</h2><p>Build 222</p><ul>
+<li>New Scroll Reel: turn several photos into one smooth 1080×1920, 30 fps scrolling video</li>
+<li>Faster editing: sliders preview live on the GPU, including Highlights/Shadows, Texture, Clarity, masks and 3D LUTs</li>
+<li>Carousels up to 20 slides, with Original or Instagram (1080 wide) size; slide edges line up exactly</li>
+<li>Exports keep camera details; location is removed unless you turn on Keep location</li>
+<li>Safer import, edits and exports: every copied byte is checked, and nothing is half-written after a crash or full disk</li>
+<li>1:1 zoom shows real pixels for RAW and on Retina screens</li>
+<li>Cull suggests brackets and focus stacks, and resumes on its own after heat or low-memory pauses</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Tue, 22 Dec 2026 02:53:37 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.63.0-b222/trails-rg-studio-1.63.0-macos.zip"
+        sparkle:edSignature="bGrFddZwVS/3dKz4x60VCm4CDAWsu3OGhp5EUfM86KmGY7pR7jBpuBM3MdFq8gx2QKtU0nb8VtRynKczIJ88Dg=="
+        sparkle:os="macos"
+        length="98396217"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.62.0 (221)</title>
       <sparkle:version>221</sparkle:version>
       <sparkle:shortVersionString>1.62.0 (221)</sparkle:shortVersionString>
