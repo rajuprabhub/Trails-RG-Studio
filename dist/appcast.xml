@@ -5,6 +5,25 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.71.0 (232)</title>
+      <sparkle:version>232</sparkle:version>
+      <sparkle:shortVersionString>1.71.0 (232)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.71.0</h2><p>Build 232</p><ul>
+<li>Reels: add a song from your Mac, with fade in and out</li>
+<li>Panorama Reel: optional AI detail for small photos, on your Mac only</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Sun, 27 Dec 2026 14:33:25 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.71.0-b232/trails-rg-studio-1.71.0-macos.zip"
+        sparkle:edSignature="WsQ+XMnw9VMY8jjaU6G+3jBV1/iK5StwjDkvqftAWEP4dw1mSzyPC484kEcgJQUwQ1QS1TsE4HmvNCiX6t6LBA=="
+        sparkle:os="macos"
+        length="103352703"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.70.0 (231)</title>
       <sparkle:version>231</sparkle:version>
       <sparkle:shortVersionString>1.70.0 (231)</sparkle:shortVersionString>
