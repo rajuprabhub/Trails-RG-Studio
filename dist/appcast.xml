@@ -5,6 +5,28 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.75.0 (237)</title>
+      <sparkle:version>237</sparkle:version>
+      <sparkle:shortVersionString>1.75.0 (237)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.75.0</h2><p>Build 237</p><ul>
+<li>Panorama: add a title, a credit and your watermark to the slices</li>
+<li>Panorama reels now start and stop softly</li>
+<li>Library: when grouped by date, a line shows where no photos were taken for three months or more</li>
+<li>Find unusable remembers checked photos and kept frames, also after a restart</li>
+<li>Find duplicates: edits and XMP files go to the Trash with their copy</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Sun, 27 Dec 2026 19:45:11 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.75.0-b237/trails-rg-studio-1.75.0-macos.zip"
+        sparkle:edSignature="fQ9gM4DQF5fFxmPvkD0VwFpA62+4KpnHTCT7OdB2b4MxHgUln5qE7Co4Kp1QsMDpVDSdYdiO5Wf0w1uqPYwjAg=="
+        sparkle:os="macos"
+        length="103642446"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.74.0 (236)</title>
       <sparkle:version>236</sparkle:version>
       <sparkle:shortVersionString>1.74.0 (236)</sparkle:shortVersionString>
