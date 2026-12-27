@@ -5,6 +5,26 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.73.0 (234)</title>
+      <sparkle:version>234</sparkle:version>
+      <sparkle:shortVersionString>1.73.0 (234)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.73.0</h2><p>Build 234</p><ul>
+<li>Portrait RAW photos open upright in the Library, the editor and exports</li>
+<li>Photos you already edited look exactly as before</li>
+<li>Exports of portrait TIFF, RW2 and RAF photos match the editor</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Sun, 27 Dec 2026 17:41:47 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.73.0-b234/trails-rg-studio-1.73.0-macos.zip"
+        sparkle:edSignature="dPYPV0ZBn6B2USSsvc6XK7Frre2/b6BT/i9fuvIcSYIgX8wJoc7b7za+KCbY1QeGTuxnEiBq0W6ombkG1fahBg=="
+        sparkle:os="macos"
+        length="103580967"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.72.0 (233)</title>
       <sparkle:version>233</sparkle:version>
       <sparkle:shortVersionString>1.72.0 (233)</sparkle:shortVersionString>
