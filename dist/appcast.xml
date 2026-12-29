@@ -5,6 +5,27 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.87.0 (249)</title>
+      <sparkle:version>249</sparkle:version>
+      <sparkle:shortVersionString>1.87.0 (249)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.87.0</h2><p>Build 249</p><ul>
+<li>Copy the edit of one photo in the Library and paste it on many others, with one Undo</li>
+<li>Exports with straighten, clarity, sharpness or noise are two to four times faster, with the same files, also when the window is hidden</li>
+<li>Pinch to zoom while you heal, paint, liquify or mask; hold the photo to see the original</li>
+<li>Glow, bloom and similar effects follow a photo you changed with Liquify</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Tue, 29 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.87.0-b249/trails-rg-studio-1.87.0-macos.zip"
+        sparkle:edSignature="v1oh6micBSejbjKFLyFNs0bLGGTou5aA0BBNDnMyaG8Z7haroJh6OiIEdWhDxZv7OHgnG2eNAeWQws2qB/9/CA=="
+        sparkle:os="macos"
+        length="144230880"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.86.0 (248)</title>
       <sparkle:version>248</sparkle:version>
       <sparkle:shortVersionString>1.86.0 (248)</sparkle:shortVersionString>
