@@ -5,6 +5,27 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.95.0 (258)</title>
+      <sparkle:version>258</sparkle:version>
+      <sparkle:shortVersionString>1.95.0 (258)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.95.0</h2><p>Build 258</p><ul>
+<li>A simpler Home: your tools in three groups, Continue editing and recent folders. It opens at once</li>
+<li>Find duplicates is several times faster on an SSD, and Stop works at once</li>
+<li>New setting: turn off "Ask before moving to Trash" in Settings, Library &amp; Browsing</li>
+<li>Fixed: in Settings, a click on the text of a switch now changes it</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Thu, 31 Dec 2026 06:31:57 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.95.0-b258/trails-rg-studio-1.95.0-macos.zip"
+        sparkle:edSignature="M5NjvM1lrod3gKaOxWI4BNML3ypPuYI26ciEXJm61LpGaqCgKkhaIPbQLDpO+GGAWbb1xRNN5O6Mq+1e9S/lBQ=="
+        sparkle:os="macos"
+        length="153896724"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.94.0 (257)</title>
       <sparkle:version>257</sparkle:version>
       <sparkle:shortVersionString>1.94.0 (257)</sparkle:shortVersionString>
