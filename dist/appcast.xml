@@ -5,6 +5,24 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.102.0 (268)</title>
+      <sparkle:version>268</sparkle:version>
+      <sparkle:shortVersionString>1.102.0 (268)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.102.0</h2><p>Build 268</p><ul>
+<li><b>See what Find duplicates is doing:</b> live numbers while it searches: files found, files to compare, exact copies so far and the space they use. Nothing is moved until you choose</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Fri, 01 Jan 2027 18:27:29 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.102.0-b268/trails-rg-studio-1.102.0-macos.zip"
+        sparkle:edSignature="w/Nf7pOZ0THk0o7IzM8w3JaqoYsqt3CseB/OCT4wOLuFvp9vJ4YNcmXQVQInZUGXS4U5RcZTBM+WRP5YT/xIBw=="
+        sparkle:os="macos"
+        length="154172134"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.101.1 (267)</title>
       <sparkle:version>267</sparkle:version>
       <sparkle:shortVersionString>1.101.1 (267)</sparkle:shortVersionString>
