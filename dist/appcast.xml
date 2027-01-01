@@ -5,6 +5,24 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.101.1 (267)</title>
+      <sparkle:version>267</sparkle:version>
+      <sparkle:shortVersionString>1.101.1 (267)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.101.1</h2><p>Build 267</p><ul>
+<li><b>Cull looks at every photo on a drive:</b> a JPEG is no longer left out because a different photo in another folder has the same name. Only real copies of a RAW are left out</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Fri, 01 Jan 2027 16:51:02 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.101.1-b267/trails-rg-studio-1.101.1-macos.zip"
+        sparkle:edSignature="hFqXimZrHk15XvrKMdnJPNxlcP0cCgCh2x+yCUhHFe8ivCJR4dHqsJsa7fHqmCuMmV2MDvHMfKywmYpVaEn2Bg=="
+        sparkle:os="macos"
+        length="154158284"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.101.0 (266)</title>
       <sparkle:version>266</sparkle:version>
       <sparkle:shortVersionString>1.101.0 (266)</sparkle:shortVersionString>
