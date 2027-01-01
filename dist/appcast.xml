@@ -5,6 +5,26 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.100.1 (265)</title>
+      <sparkle:version>265</sparkle:version>
+      <sparkle:shortVersionString>1.100.1 (265)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.100.1</h2><p>Build 265</p><ul>
+<li><b>Deleting one by one:</b> after a photo goes to the Trash the next one is selected, so you can go straight on</li>
+<li><b>Cull:</b> the line with picked, rejected and not decided stays when you move to the next photo</li>
+<li><b>Very large folders:</b> the app now says when it loaded only the first 20,000 files, so you can open a subfolder for the rest</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Fri, 01 Jan 2027 14:21:33 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.100.1-b265/trails-rg-studio-1.100.1-macos.zip"
+        sparkle:edSignature="yzRfF9gVfAYp+tu9SDuDZopotSSxsG5wVcI8nEZabsi0aHm1lrz42OH7WZhhoVcGPwQzxfuy8eDwDKOTHKaxCQ=="
+        sparkle:os="macos"
+        length="154146152"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.100.0 (264)</title>
       <sparkle:version>264</sparkle:version>
       <sparkle:shortVersionString>1.100.0 (264)</sparkle:shortVersionString>
