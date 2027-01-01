@@ -5,6 +5,26 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.101.0 (266)</title>
+      <sparkle:version>266</sparkle:version>
+      <sparkle:shortVersionString>1.101.0 (266)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.101.0</h2><p>Build 266</p><ul>
+<li><b>A whole drive at once:</b> the app now loads up to 100,000 files of a folder with its subfolders, before 20,000, and Cull can scan them in one go</li>
+<li><b>Deleting stays quick:</b> in a large folder the app no longer stands still for a moment after each delete</li>
+<li><b>Large scans:</b> saving and loading the result no longer holds up the app, and a scan needs less memory</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Fri, 01 Jan 2027 15:09:11 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.101.0-b266/trails-rg-studio-1.101.0-macos.zip"
+        sparkle:edSignature="PThVvrWBN5ciwQIqfkacXHN4ibFzRGZ0AafDmlXEM2rm4XzNgvsISRK5B/qShg733rWCd4HP1lPgXx7IeIqYCw=="
+        sparkle:os="macos"
+        length="154150540"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.100.1 (265)</title>
       <sparkle:version>265</sparkle:version>
       <sparkle:shortVersionString>1.100.1 (265)</sparkle:shortVersionString>
