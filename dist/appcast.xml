@@ -5,6 +5,28 @@
     <description>macOS updates for Trails RG Studio (Sparkle)</description>
     <language>en</language>
     <item>
+      <title>Version 1.100.0 (264)</title>
+      <sparkle:version>264</sparkle:version>
+      <sparkle:shortVersionString>1.100.0 (264)</sparkle:shortVersionString>
+      <description><![CDATA[
+<h2>Trails RG Studio 1.100.0</h2><p>Build 264</p><ul>
+<li><b>See what Cull is doing:</b> the photo, its subject close up, the time left, and live counts of best, soft and possibly blurry photos</li>
+<li><b>A clear way from start to end:</b> scan, look at the scenes, accept the suggestions in one click (with Undo), then copy, edit or move</li>
+<li><b>Faster:</b> the first Fast scan of RAW photos takes about half the time</li>
+<li><b>Safer:</b> a scan keeps its progress when the app closes or the drive is pulled out</li>
+<li>Pick best now picks only from scenes of two or more photos</li>
+<li>See <a href="https://www.trailsrg.com/apps/studio/versions">trailsrg.com/apps/studio/versions</a> for full notes</li>
+</ul>
+]]></description>
+      <pubDate>Fri, 01 Jan 2027 13:02:47 +0000</pubDate>
+      <enclosure
+        url="https://github.com/rajuprabhub/Trails-RG-Studio/releases/download/v1.100.0-b264/trails-rg-studio-1.100.0-macos.zip"
+        sparkle:edSignature="U/Z5CWQ9nyjFkcym21XNi5PLQKaH2Ma8DXrmbhpPikRqtYPmjmd8cKRCwBP67NK+ZqQFr73AxeWbqcXKbUM7Cg=="
+        sparkle:os="macos"
+        length="154140572"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 1.99.0 (263)</title>
       <sparkle:version>263</sparkle:version>
       <sparkle:shortVersionString>1.99.0 (263)</sparkle:shortVersionString>
